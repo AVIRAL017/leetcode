@@ -101,3 +101,15 @@ leetcode-solutions/
 │   └── solution.cpp
 │
 └── ...
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0072-edit-distance](https://github.com/AVIRAL017/leetcode/tree/main/0072-edit-distance/) | Medium |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0072-edit-distance](https://github.com/AVIRAL017/leetcode/tree/main/0072-edit-distance/) | Medium |
+<!---LeetCode Topics End-->
