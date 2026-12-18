@@ -112,4 +112,17 @@ leetcode-solutions/
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0072-edit-distance](https://github.com/AVIRAL017/leetcode/tree/main/0072-edit-distance/) | Medium |
+| [0300-longest-increasing-subsequence](https://github.com/AVIRAL017/leetcode/tree/main/0300-longest-increasing-subsequence/) | Medium |
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0300-longest-increasing-subsequence](https://github.com/AVIRAL017/leetcode/tree/main/0300-longest-increasing-subsequence/) | Medium |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0300-longest-increasing-subsequence](https://github.com/AVIRAL017/leetcode/tree/main/0300-longest-increasing-subsequence/) | Medium |
+## Longest Increasing Subsequence
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0300-longest-increasing-subsequence](https://github.com/AVIRAL017/leetcode/tree/main/0300-longest-increasing-subsequence/) | Medium |
 <!---LeetCode Topics End-->
